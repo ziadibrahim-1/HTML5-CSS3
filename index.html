@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<style>
+    button {
+        background-color: blue;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+    }
+    .container {
+        width: 600px;
+    }
+    video{
+        width: 100%;
+    }
+    #progress {
+        width: 80%;
+    }
+   
+</style>
+
+<body>
+    <div class="container">
+        <video src="./Nemo's First Day At School 🐠  Finding Nemo  Disney Kids - Disney Kids (360p, h264).mp4" width="600"
+        height="400" id="vid"></video>
+
+    <input type="range" id="progress" value="0" min="0" max="100"> <span id="time">0:00 / 0:00</span>
+    </div>
+    <br>
+    <button onclick="playVid()">Play Video</button>
+    <button onclick="pauseVid()">Pause Video</button>
+    <button onclick="Backfast()">
+        << </button>
+            <button onclick="Back()">
+                < </button>
+                    <button onclick="Forward()"> > </button>
+                    <button onclick="ForwardFast()"> >> </button>
+
+                    <input type="range" id="volume" min="0" max="100" step="10" value="10"
+                        onchange="changeVolume(this.value)">
+                    <button onclick="toggleMute()">Mute</button>
+
+                    <br><br>
+
+                    <label for="speed"> Speed: </label>
+                    <input type="range" name="speed" min="0.5" max="2" step="0.25" value="1"
+                        onchange="changeSpeed(this.value)">
+
+                    <br><br>
+                    <div>
+                     <a href="./task2.html"> click to go Task2</a>   
+                    </div>
+                    
+                    <script src="./scripts/task1.js"></script>
+</body>
+
+</html>
